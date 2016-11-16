@@ -4,13 +4,17 @@
 2. Create a new Environment Variable QT_QPA_PLATFORM_PLUGIN_PATH with value <Path of WorkoutEditor>\platforms<br>
 Example: C:\Program Files\WorkoutEditor\platforms<br>
 <br>
-3. Start WorkoutEditor and you will get a MessagesBox "No User Information"<br>
+3. If you want to use WorkoutEditor with Dropbox or GoogleDrive, create a folder in the cloud folder and put the **WorkoutEditor_values.ini** in this folder.<br> 
+<br>
+4. Start WorkoutEditor and you will get a MessagesBox "No User Information"<br>
 Please press ok and open Preferences (Menu->Options->Preferences) and fill the following entries<br>
 **Athlete Folder:** Insert your Name with a /. This entry represent the Athlete Folder of you in GC<br>
 Example: /Thomas<br>
-**Workout-Schedule:** Insert where the Schedule files should be stored. Please insert the complete Path.<br>
+**Workout-Schedule:** Insert where the Schedule files should be stored. Please insert the complete Path. For cloud user, use the folder your created at step 3.<br>
 Example: C:/Dropbox/WorkoutEditor<br>
-**Standard-Workouts:** Insert where the Standard Workout files should be stored. Please insert the complete Path.<br>
-Example: C:/Dropbox/WorkoutEditor
+**Standard-Workouts:** Insert where the Standard Workout files should be stored. Please insert the complete Path. . For cloud user, use the folder your created at step 3.<br>
+Example: C:/Dropbox/WorkoutEditor<br>
+<br>
+
 
 
