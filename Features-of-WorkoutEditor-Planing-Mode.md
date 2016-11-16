@@ -1,4 +1,3 @@
-# Features of WorkoutEditor Planing Mode
 * Create a Year Schedule based on a saison plan
 * Create a Week Schedule based on the raw week entries in year schedule
 * Define different sports like Swim, Bike, Bun, Strenght 
