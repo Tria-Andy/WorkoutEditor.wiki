@@ -10,6 +10,7 @@ Example: C:\Program Files\WorkoutEditor\platforms<br>
 Please press ok and open Preferences (Menu->Options->Preferences) and fill the following entries<br>
 **Athlete Folder:** Insert your Name with a /. This entry represent the Athlete Folder of you in GC<br>
 Example: /Thomas<br>
+**Athlete YoB:** Insert your Year of Birth. It is necessary to calculate Run and Swim total work / KCalories<br>
 **Workout-Schedule:** Insert where the Schedule files should be stored. Please insert the complete Path. For cloud user, use the folder your created at step 3.<br>
 Example: C:/Dropbox/WorkoutEditor<br>
 **Standard-Workouts:** Insert where the Standard Workout files should be stored. Please insert the complete Path. . For cloud user, use the folder your created at step 3.<br>
