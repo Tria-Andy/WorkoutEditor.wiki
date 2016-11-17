@@ -5,4 +5,4 @@
 * Create your own Standard Workouts and put them into a day of your week schedule depending on selected sport
 * Get an overview of your complete estimate trainings load of your year, week and day workouts
 * Export single planed workouts, complete days or weeks into GoldenCheetah
-* Tools to estimate Trainings Stress and pace for different distances
+* Tools to estimate Trainings Stress and pace for different distances and durations
