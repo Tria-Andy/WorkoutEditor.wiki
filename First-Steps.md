@@ -18,7 +18,7 @@ Example: C:/Dropbox/WorkoutEditor<br>Restart WorkoutEditor after this step. Now 
 <br>
 5. WorkoutEditor use some information out of user defined fields from GC. I use e.g **Workout Code** (Short Text) and **Workout Content** (Text) to store WorkoutCode and the average of Intervall / common workout information to GC. You have to define user fields in GC(if not already done) and add these fields in Preferences. Go to Selections Tab, select JsonFile and add the Name of the fields.<br>
 <br>
-6. Set up your Threshold values at Preferences<br>
+6. Set up your Threshold values in Preferences<br>
 <br>
 7. You can use the predefined values in Selections for Sport, Level, Phase, Cycle, WorkoutCode and IntEdtior but you can delete them and create your own but don´t delete Athlete,Device and Sport at JsonFile!
 
