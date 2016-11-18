@@ -22,4 +22,4 @@ for each Sport you can define<br>
 **Pace:** Avg Pace<br> 
 **Stress:** estimated stress score based on duration and the factor in Preferences->Threshold<br>
 <br>
-After Ok, all entries are displayed in the row and also summery pane is getting refreshed
+After Ok, all entries are displayed in the row of the week and also summery pane is getting refreshed
