@@ -14,7 +14,7 @@ Example: /Thomas<br>
 **Workout-Schedule:** Insert where the Schedule files should be stored. Please insert the complete Path. For cloud user, use the folder your created at step 3.<br>
 Example: C:/Dropbox/WorkoutEditor<br>
 **Standard-Workouts:** Insert where the Standard Workout files should be stored. Please insert the complete Path. . For cloud user, use the folder your created at step 3.<br>
-Example: C:/Dropbox/WorkoutEditor<br>Restart WorkoutEditor after this step. You will have an empty Week and Year Calender you have to fill it.<br> 
+Example: C:/Dropbox/WorkoutEditor<br>Restart WorkoutEditor after this step. Now you will have an empty Week and Year Calender you can fill.<br> 
 <br>
 5. WorkoutEditor use some information out of user defined fields from GC. I use e.g **Workout Code** (Short Text) and **Workout Content** (Text) to store WorkoutCode and the average of Intervall / common workout information to GC. You have to define user fields in GC(if not already done) and add these fields in Preferences. Go to Selections Tab, select JsonFile and add the Name of the fields.<br>
 <br>
