@@ -44,3 +44,10 @@ Like in new workout form<br>
 **Copy:** Copy the workout to the selected date/time with all informations.<br>
 **Delete:** Delete the selected workout from that day<br>
 
+### Overview of a week
+Click on the first column of a week and you see a week popup with planed duration and stress distribution<br>
+![weekpopup](https://github.com/Tria-Andy/WorkoutEditor/blob/develop/wiki/WorkoutEdior_week.png)<br>
+with the button ![copy](https://github.com/Tria-Andy/WorkoutEditor/blob/develop/icons/Load.png) you can copy this week into another week. Just select the week in the combobox where you want to copy the current week. The Save ![save](https://github.com/Tria-Andy/WorkoutEditor/blob/develop/icons/Save.png) button has currently no function.<br>
+<br>
+On the left side the summery page always show the currently selected week with a complete summery and for each sport in that week.
+![](https://github.com/Tria-Andy/WorkoutEditor/blob/develop/wiki/WorkoutEdior_planer.png)
