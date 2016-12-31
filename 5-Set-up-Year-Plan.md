@@ -4,7 +4,7 @@ Select Year at DropBox
 To add values to a week, click on first column of it.
 <br>
 ### Add/Edit Week Values
-![](https://github.com/Tria-Andy/WorkoutEditor/blob/develop/wiki/workout_week.PNG)
+![](https://github.com/Tria-Andy/WorkoutEditor/blob/master/wiki/workout_week.PNG)
 <br>
 ### Upper Group
 **First DoW:** First Day of week<br>
@@ -24,9 +24,10 @@ for each Sport you can define<br>
 <br>
 After Ok, all entries are displayed in the row of the week and also summery pane is getting refreshed
 <br>
-![Year](https://github.com/Tria-Andy/WorkoutEditor/blob/develop/wiki/WorkoutEdior_planer_year.png)
+![Year](https://github.com/Tria-Andy/WorkoutEditor/blob/master/wiki/WorkoutEdior_planer_year.png)
 with combobox next to Year you can select a specific phase<br>
 <br>
 With a click on Summery pane (for each row) a popup shows the complete year / selected phase in a graph
 With combox Y-Axis you can change the view for Duration, Distance and Workouts
-![Popup](https://github.com/Tria-Andy/WorkoutEditor/blob/develop/wiki/WorkoutEditor_Yearpop.PNG)
+![Popup](https://github.com/Tria-Andy/WorkoutEditor/blob/master/wiki/WorkoutEditor_Yearpop.PNG)
+![](https://github.com/Tria-Andy/WorkoutEditor/blob/master/wiki/WorkoutEditor_Yearpop_Phase.PNG)
